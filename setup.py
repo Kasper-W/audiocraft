@@ -52,6 +52,11 @@ setup(
     packages=[p for p in find_packages() if p.startswith('audiocraft')],
     package_data={'audiocraft': ['py.typed']},
     include_package_data=True,
+    entry_points={
+        'console_scripts': [
+            'bazzite-link=audiocraft.bazzite_link.cli:main',
+        ],
+    },
     license='MIT License',
     classifiers=[
         # Trove classifiers
